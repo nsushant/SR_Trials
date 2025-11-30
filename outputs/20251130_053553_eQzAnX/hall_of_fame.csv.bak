@@ -1,0 +1,12 @@
+Complexity,Loss,Equation
+1,2.2445443e-8,"0.042222783"
+5,2.216169e-8,"cos(cos(vz_depot)) * 0.050795715"
+6,2.2080739e-8,"abs(0.049443472 / cosh(cos(vz_depot)))"
+8,2.179383e-8,"tanh(cos(tanh(vx_depot + z_cl))) * 0.074472"
+9,2.155387e-8,"(cos(tanh(vx_depot + z_cl)) * 0.074472) / 1.3367053"
+10,2.1553559e-8,"tan(cos(tanh(z_cl + vx_depot)) * (0.074472 / 1.3367053))"
+11,2.1478002e-8,"0.028963309 / exp(tanh(sinh(cosh(vy_client * x_ser)) * -0.10799829))"
+12,2.144315e-8,"0.03732022 / sinh(exp(cosh(x_ser * (x_cl * -1.3469375)) * -0.10243057))"
+13,2.1410452e-8,"0.03732022 / sinh(exp(tanh(cosh(x_ser * (x_ser * x_cl)) * -0.10243057)))"
+14,2.1410381e-8,"tan(0.03732022 / sinh(exp(tanh(cosh(x_ser * (x_ser * x_cl)) * -0.10243057))))"
+15,2.1410353e-8,"tan(tan(0.03732022 / sinh(exp(tanh(cosh(x_ser * (x_cl * x_ser)) * -0.10243057)))))"
